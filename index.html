@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All In Solutions — Your Complete Digital Universe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@splinetool/viewer@1.9.28/build/spline-viewer.js" type="module"></script>
+</head>
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="infinity">∞</div>
+            <h1 class="loader-text">ALL IN SOLUTIONS</h1>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- ANIMATED BACKGROUND -->
+    <div class="stars"></div>
+    <div class="gradient-bg"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-symbol">∞</span>
+            <span class="logo-text">All In Solutions</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-cta">Launch Project 🚀</button>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="pulse-dot"></span>
+                Available for new projects
+            </div>
+            <h1 class="hero-title">
+                <span class="gradient-text">All In</span><br>
+                <span class="outline-text">Solutions</span>
+            </h1>
+            <p class="hero-subtitle">
+                Your Complete Digital Universe — Web Development, App Development, 
+                Digital Marketing & Social Media, all in one extraordinary place.
+            </p>
+            <div class="hero-cta">
+                <button class="btn-primary">
+                    <span>Launch Your Project</span>
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2"/></svg>
+                </button>
+                <button class="btn-secondary">
+                    <span class="play-icon">▶</span>
+                    Watch the Magic
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><h3>250+</h3><p>Projects Launched</p></div>
+                <div class="stat"><h3>40+</h3><p>Countries Served</p></div>
+                <div class="stat"><h3>98%</h3><p>Client Retention</p></div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="orb-container">
+                <div class="orb orb-main"></div>
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+                <div class="orb orb-3"></div>
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to Explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <span class="section-tag">OUR SERVICES</span>
+            <h2 class="section-title">The <span class="gradient-text">Solar System</span> of Solutions</h2>
+            <p class="section-subtitle">Every service is a planet in your digital universe. Hover to explore.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-service="web">
+                <div class="service-icon">🌐</div>
+                <h3>Web Development</h3>
+                <p>Stunning, blazing-fast websites that convert visitors into customers.</p>
+                <ul class="service-features">
+                    <li>✦ Custom Design</li>
+                    <li>✦ SEO Optimized</li>
+                    <li>✦ Mobile First</li>
+                </ul>
+                <a href="#" class="service-link">Explore →</a>
+                <div class="card-glow"></div>
+            </div>
+            <div class="service-card featured" data-service="app">
+                <div class="service-icon">📱</div>
+                <h3>App Development</h3>
+                <p>Native and cross-platform apps that users love and remember.</p>
+                <ul class="service-features">
+                    <li>✦ iOS & Android</li>
+                    <li>✦ Cross-Platform</li>
+                    <li>✦ AI Integration</li>
+                </ul>
+                <a href="#" class="service-link">Explore →</a>
+                <div class="card-glow"></div>
+            </div>
+            <div class="service-card" data-service="marketing">
+                <div class="service-icon">📈</div>
+                <h3>Digital Marketing</h3>
+                <p>Data-driven campaigns that scale your business to the moon.</p>
+                <ul class="service-features">
+                    <li>✦ SEO & SEM</li>
+                    <li>✦ Email Marketing</li>
+                    <li>✦ Analytics</li>
+                </ul>
+                <a href="#" class="service-link">Explore →</a>
+                <div class="card-glow"></div>
+            </div>
+            <div class="service-card" data-service="social">
+                <div class="service-icon">📸</div>
+                <h3>Social Media Marketing</h3>
+                <p>Build communities, create viral content, dominate every platform.</p>
+                <ul class="service-features">
+                    <li>✦ Content Creation</li>
+                    <li>✦ Community Mgmt</li>
+                    <li>✦ Paid Ads</li>
+                </ul>
+                <a href="#" class="service-link">Explore →</a>
+                <div class="card-glow"></div>
+            </div>
+            <div class="service-card" data-service="design">
+                <div class="service-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Pixel-perfect designs that look beautiful and feel intuitive.</p>
+                <ul class="service-features">
+                    <li>✦ Brand Identity</li>
+                    <li>✦ Prototyping</li>
+                    <li>✦ Design Systems</li>
+                </ul>
+                <a href="#" class="service-link">Explore →</a>
+                <div class="card-glow"></div>
+            </div>
+            <div class="service-card" data-service="ai">
+                <div class="service-icon">🤖</div>
+                <h3>AI Solutions</h3>
+                <p>Cutting-edge AI tools and chatbots that revolutionize your business.</p>
+                <ul class="service-features">
+                    <li>✦ AI Chatbots</li>
+                    <li>✦ Automation</li>
+                    <li>✦ ML Models</li>
+                </ul>
+                <a href="#" class="service-link">Explore →</a>
+                <div class="card-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS SECTION -->
+    <section class="process">
+        <div class="section-header">
+            <span class="section-tag">OUR PROCESS</span>
+            <h2 class="section-title">The <span class="gradient-text">Launch Sequence</span></h2>
+        </div>
+        <div class="timeline">
+            <div class="timeline-line"></div>
+            <div class="timeline-item">
+                <div class="timeline-number">01</div>
+                <div class="timeline-content">
+                    <h3>🔍 DISCOVER</h3>
+                    <p>We dive deep into your vision, goals, and target audience.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">02</div>
+                <div class="timeline-content">
+                    <h3>🎨 DESIGN</h3>
+                    <p>We craft pixel-perfect experiences that reflect your brand.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">03</div>
+                <div class="timeline-content">
+                    <h3>⚙️ DEVELOP</h3>
+                    <p>We build with cutting-edge tech and best practices.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">04</div>
+                <div class="timeline-content">
+                    <h3>🚀 DEPLOY</h3>
+                    <p>We launch you into orbit with flawless execution.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">05</div>
+                <div class="timeline-content">
+                    <h3>📈 DOMINATE</h3>
+                    <p>We grow you to the stars with ongoing optimization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section class="portfolio" id="portfolio">
+        <div class="section-header">
+            <span class="section-tag">PORTFOLIO</span>
+            <h2 class="section-title">Hall of <span class="gradient-text">Legends</span></h2>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item large">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #2A2A2A, #555555);"></div>
+                <div class="portfolio-overlay">
+                    <span class="portfolio-tag">Web Development</span>
+                    <h3>NexaCommerce Platform</h3>
+                    <p>E-commerce reimagined</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #444444, #1A1A1A);"></div>
+                <div class="portfolio-overlay">
+                    <span class="portfolio-tag">App Development</span>
+                    <h3>FitLife App</h3>
+                    <p>Mobile fitness revolution</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #666666, #333333);"></div>
+                <div class="portfolio-overlay">
+                    <span class="portfolio-tag">Marketing</span>
+                    <h3>BrandBoost Campaign</h3>
+                    <p>500% ROI achieved</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #333333, #777777);"></div>
+                <div class="portfolio-overlay">
+                    <span class="portfolio-tag">Social Media</span>
+                    <h3>Viral Studios</h3>
+                    <p>10M+ impressions</p>
+                </div>
+            </div>
+            <div class="portfolio-item large">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #555555, #222222);"></div>
+                <div class="portfolio-overlay">
+                    <span class="portfolio-tag">AI Solutions</span>
+                    <h3>SmartBot AI</h3>
+                    <p>Next-gen chatbot platform</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing" id="pricing">
+        <div class="section-header">
+            <span class="section-tag">PRICING</span>
+            <h2 class="section-title">Choose Your <span class="gradient-text">Power Level</span></h2>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-icon">🌱</div>
+                <h3>STARTER</h3>
+                <p class="pricing-tagline">For ambitious startups</p>
+                <div class="pricing-price"><span class="currency">$</span>999<span class="period">/mo</span></div>
+                <ul class="pricing-features">
+                    <li>✓ Custom Website</li>
+                    <li>✓ Basic SEO</li>
+                    <li>✓ 2 Social Platforms</li>
+                    <li>✓ Email Support</li>
+                    <li>✓ Monthly Reports</li>
+                </ul>
+                <button class="btn-outline">Get Started</button>
+            </div>
+            <div class="pricing-card popular">
+                <div class="popular-badge">⭐ MOST POPULAR</div>
+                <div class="pricing-icon">🚀</div>
+                <h3>GROWTH</h3>
+                <p class="pricing-tagline">For scaling brands</p>
+                <div class="pricing-price"><span class="currency">$</span>2,499<span class="period">/mo</span></div>
+                <ul class="pricing-features">
+                    <li>✓ Everything in Starter</li>
+                    <li>✓ Mobile App Development</li>
+                    <li>✓ Advanced SEO + Ads</li>
+                    <li>✓ 5 Social Platforms</li>
+                    <li>✓ Priority Support 24/7</li>
+                    <li>✓ Weekly Strategy Calls</li>
+                </ul>
+                <button class="btn-primary">Get Started</button>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-icon">👑</div>
+                <h3>EMPIRE</h3>
+                <p class="pricing-tagline">For market leaders</p>
+                <div class="pricing-price">Custom</div>
+                <ul class="pricing-features">
+                    <li>✓ Everything in Growth</li>
+                    <li>✓ AI Solutions</li>
+                    <li>✓ Dedicated Team</li>
+                    <li>✓ Unlimited Revisions</li>
+                    <li>✓ White-Label Options</li>
+                    <li>✓ VIP Concierge</li>
+                </ul>
+                <button class="btn-outline">Contact Us</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="section-header">
+            <span class="section-tag">TESTIMONIALS</span>
+            <h2 class="section-title">Voices from the <span class="gradient-text">Galaxy</span></h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars-rating">⭐⭐⭐⭐⭐</div>
+                <p>"All In Solutions transformed our business. Their work is nothing short of magical. Revenue tripled in 6 months!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #333333, #666666);">SM</div>
+                    <div><h4>Sarah Mitchell</h4><span>CEO, TechVenture</span></div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars-rating">⭐⭐⭐⭐⭐</div>
+                <p>"The most extraordinary digital agency I've ever worked with. They don't just deliver — they over-deliver every time."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #444444, #222222);">JD</div>
+                    <div><h4>James Davidson</h4><span>Founder, StartupX</span></div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars-rating">⭐⭐⭐⭐⭐</div>
+                <p>"Mind-blowing creativity meets technical excellence. Our app reached 1M downloads in just 3 months!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #555555, #333333);">EL</div>
+                    <div><h4>Emma Liu</h4><span>CMO, BrandFlow</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2 class="section-title">Initiate <span class="gradient-text">Launch Sequence</span></h2>
+                <p>Ready to take your business to the stars? Let's build something extraordinary together.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div><h4>Email</h4><p>hello@allinsolutions.com</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div><h4>Phone</h4><p>7051871760</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div><h4>Location</h4><p>Worldwide — Remote First</p></div>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-header">🛰️ MISSION CONTROL</div>
+                <div class="form-group">
+                    <label>Commander Name</label>
+                    <input type="text" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label>Communication Channel</label>
+                    <input type="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Mission Type</label>
+                    <select required>
+                        <option value="">Select service</option>
+                        <option>Web Development</option>
+                        <option>App Development</option>
+                        <option>Digital Marketing</option>
+                        <option>Social Media Marketing</option>
+                        <option>Complete Package</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Mission Brief</label>
+                    <textarea rows="4" required placeholder="Tell us about your project..."></textarea>
+                </div>
+                <button type="submit" class="btn-launch">
+                    <span>🚀 INITIATE LAUNCH</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="nav-logo">
+                    <span class="logo-symbol">∞</span>
+                    <span class="logo-text">All In Solutions</span>
+                </div>
+                <p>Your complete digital universe. We don't build websites — we build worlds.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">📘</a>
+                    <a href="#" class="social-link">🐦</a>
+                    <a href="#" class="social-link">📷</a>
+                    <a href="#" class="social-link">💼</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">App Development</a></li>
+                    <li><a href="#">Digital Marketing</a></li>
+                    <li><a href="#">Social Media</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Join 10,000+ explorers</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="your@email.com">
+                    <button>→</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 All In Solutions. Crafted with ❤️ across the universe.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
